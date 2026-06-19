@@ -1,0 +1,33 @@
+openapi: 3.0.0
+info:
+  title: SKY SMART API
+  version: 0.1.0
+paths:
+  /api/auth/login:
+    post:
+      summary: Login (mock)
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+      responses:
+        '200':
+          description: success
+  /api/student/progress:
+    get:
+      summary: Get student progress (mock)
+      parameters: []
+      responses:
+        '200':
+          description: success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  progress:
+                    type: number
